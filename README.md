@@ -9,7 +9,7 @@ Print-grade data visualisation plates from [SubScout](https://github.com/AdmcCar
 slot, source / units / confidence strip, notes, declared exceptions). Static by design.
 
 ```
-uv run plate render path/to/built-site --size a3-landscape --size a1-portrait --dpi 200 --density rich --legend rail
+uv run python -m plate render path/to/built-site --size a3-landscape --size a1-portrait --dpi 200 --density rich --legend rail
 ```
 
 Input is a site built by SubScout (>= 0.5.0) in which chart blocks carry `export: true`; Plate reads each
